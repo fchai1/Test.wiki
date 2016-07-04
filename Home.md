@@ -8,3 +8,9 @@ npm install; npm start
 3. Access the webpage
 
 http://localhost:8000/view1/view1.html
+
+4. Install Cassandra
+
+npm install cassandra-driver
+npm install async
+
