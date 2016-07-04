@@ -19,3 +19,35 @@ npm install async
 
 https://www.digitalocean.com/community/tutorials/how-to-install-cassandra-and-run-a-single-node-cluster-on-ubuntu-14-04
 
+
+
+
+
+
+CREATE KEYSPACE test WITH replication = {'class': 'SimpleStrategy', 'replication_factor': '1'}  AND durable_writes = true;
+
+
+
+How to use cassandra: 
+
+cqlsh
+
+
+CREATE KEYSPACE "test" WITH replication = {'class': 'SimpleStrategy', 'replication_factor':1};
+
+
+USE test
+
+CREATE TABLE emp(
+        ...    emp_id int PRIMARY KEY,
+        ...    emp_name text,
+        ...    emp_city text,
+        ...    emp_sal varint,
+        ...    emp_phone varint
+        ...    );
+
+
+INSERT INTO emp (emp_id, emp_name, emp_city, emp_phone, emp_sal)
+        ...    VALUES(1,'ram', 'Hyderabad', 9848022338, 50000);
+
+SELECT * from emp ;
