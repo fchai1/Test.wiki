@@ -1,3 +1,5 @@
+Client side: 
+
 How to run
 
 1. Download npm from https://nodejs.org/en/download/
@@ -9,11 +11,18 @@ npm install; npm start
 
 http://localhost:8000/view1/view1.html
 
-4. Install Cassandra nodejs driver
 
-npm install cassandra-driver
 
-npm install async
+Server side:
+
+Start server
+
+cd server/complete; mvn clean install; java -jar gs-rest-service-0.1.0.jar
+
+Access server through REST API
+
+http://localhost:8080/greeting
+
 
 5. Install Cassandra
 
